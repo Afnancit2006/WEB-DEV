@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/WEB-DEV/microscopy/static/css/main.b5c8b39b.css",
+    "main.js": "/WEB-DEV/microscopy/static/js/main.ef2849eb.js",
+    "index.html": "/WEB-DEV/microscopy/index.html",
+    "main.b5c8b39b.css.map": "/WEB-DEV/microscopy/static/css/main.b5c8b39b.css.map",
+    "main.ef2849eb.js.map": "/WEB-DEV/microscopy/static/js/main.ef2849eb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b5c8b39b.css",
+    "static/js/main.ef2849eb.js"
+  ]
+}
